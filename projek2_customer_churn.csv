@@ -1,0 +1,206 @@
+id_pelanggan,jenis_kelamin,lama_berlangganan_bulan,jenis_kontrak,layanan_internet,tagihan_bulanan,status_churn
+PLG-001,Laki-laki,15,1 Tahun,Reguler,220000,Ya
+PLG-002,Perempuan,15,1 Tahun,Tanpa Internet,100000,Tidak
+PLG-003,Perempuan,4,Bulanan,Fiber Optik,400000,Ya
+PLG-004,Perempuan,35,2 Tahun,Fiber Optik,400000,Tidak
+PLG-005,Perempuan,17,1 Tahun,Fiber Optik,250000,Tidak
+PLG-006,Perempuan,12,1 Tahun,Fiber Optik,250000,Tidak
+PLG-007,Laki-laki,36,2 Tahun,Fiber Optik,350000,Tidak
+PLG-008,Laki-laki,4,Bulanan,Fiber Optik,300000,Ya
+PLG-009,Laki-laki,7,1 Tahun,Tanpa Internet,120000,Ya
+PLG-010,Laki-laki,19,Bulanan,Fiber Optik,350000,Tidak
+PLG-011,Perempuan,22,Bulanan,Reguler,180000,Tidak
+PLG-012,Perempuan,21,1 Tahun,Reguler,180000,Tidak
+PLG-013,Laki-laki,1,Bulanan,Fiber Optik,300000,Ya
+PLG-014,Perempuan,3,Bulanan,Fiber Optik,350000,Ya
+PLG-015,Laki-laki,22,1 Tahun,Fiber Optik,300000,Tidak
+PLG-016,Perempuan,8,Bulanan,Reguler,200000,Tidak
+PLG-017,Perempuan,27,2 Tahun,Reguler,150000,Tidak
+PLG-018,Laki-laki,25,2 Tahun,Tanpa Internet,120000,Tidak
+PLG-019,Laki-laki,25,2 Tahun,Reguler,200000,Tidak
+PLG-020,Perempuan,7,Bulanan,Fiber Optik,300000,Ya
+PLG-021,Laki-laki,16,Bulanan,Reguler,180000,Tidak
+PLG-022,Laki-laki,23,Bulanan,Fiber Optik,350000,Tidak
+PLG-023,Perempuan,18,Bulanan,Fiber Optik,300000,Tidak
+PLG-024,Laki-laki,5,Bulanan,Fiber Optik,350000,Tidak
+PLG-025,Laki-laki,18,Bulanan,Reguler,200000,Tidak
+PLG-026,Laki-laki,18,Bulanan,Fiber Optik,300000,Tidak
+PLG-027,Perempuan,9,Bulanan,Fiber Optik,450000,Ya
+PLG-028,Perempuan,18,Bulanan,Reguler,150000,Tidak
+PLG-029,Laki-laki,15,Bulanan,Tanpa Internet,100000,Tidak
+PLG-030,Perempuan,4,Bulanan,Reguler,200000,Tidak
+PLG-031,Perempuan,18,1 Tahun,Reguler,150000,Tidak
+PLG-032,Laki-laki,24,Bulanan,Reguler,220000,Tidak
+PLG-033,Laki-laki,7,Bulanan,Fiber Optik,400000,Ya
+PLG-034,Perempuan,2,Bulanan,Fiber Optik,,Ya
+PLG-035,Perempuan,36,2 Tahun,Tanpa Internet,120000,Tidak
+PLG-036,Laki-laki,9,Bulanan,Reguler,180000,Ya
+PLG-037,Perempuan,33,2 Tahun,Fiber Optik,400000,Tidak
+PLG-038,Perempuan,22,1 Tahun,Reguler,200000,Tidak
+PLG-039,Perempuan,16,Bulanan,Tanpa Internet,130000,Tidak
+PLG-040,Perempuan,24,2 Tahun,Fiber Optik,300000,Tidak
+PLG-041,Laki-laki,28,1 Tahun,Tanpa Internet,130000,Tidak
+PLG-042,Perempuan,14,1 Tahun,Reguler,220000,Ya
+PLG-043,Laki-laki,14,Bulanan,Tanpa Internet,130000,Tidak
+PLG-044,Perempuan,26,1 Tahun,Reguler,220000,Tidak
+PLG-045,Perempuan,4,Bulanan,Fiber Optik,450000,Ya
+PLG-046,Perempuan,16,1 Tahun,Fiber Optik,350000,Tidak
+PLG-047,Laki-laki,2,Bulanan,Tanpa Internet,130000,Ya
+PLG-048,Perempuan,18,Bulanan,Tanpa Internet,100000,Tidak
+PLG-049,Laki-laki,18,Bulanan,Tanpa Internet,120000,Tidak
+PLG-050,Laki-laki,12,Bulanan,Reguler,180000,Tidak
+PLG-051,Laki-laki,23,Bulanan,Fiber Optik,300000,Tidak
+PLG-052,Perempuan,15,1 Tahun,Fiber Optik,250000,Tidak
+PLG-053,Laki-laki,2,Bulanan,Fiber Optik,300000,Ya
+PLG-054,Perempuan,6,Bulanan,Fiber Optik,300000,Ya
+PLG-055,Perempuan,9,Bulanan,Fiber Optik,350000,Tidak
+PLG-056,Laki-laki,16,1 Tahun,Reguler,150000,Tidak
+PLG-057,Perempuan,20,1 Tahun,Tanpa Internet,130000,Tidak
+PLG-058,Laki-laki,3,Bulanan,Fiber Optik,450000,Ya
+PLG-059,Laki-laki,22,Bulanan,Reguler,220000,Tidak
+PLG-060,Perempuan,22,2 Tahun,Reguler,200000,Tidak
+PLG-061,Laki-laki,1,Bulanan,Fiber Optik,400000,Ya
+PLG-062,Perempuan,6,Bulanan,Fiber Optik,400000,Ya
+PLG-063,Perempuan,27,1 Tahun,Fiber Optik,400000,Tidak
+PLG-064,Laki-laki,5,Bulanan,Reguler,180000,Ya
+PLG-065,Perempuan,28,2 Tahun,Fiber Optik,300000,Tidak
+PLG-066,Laki-laki,13,1 Tahun,Reguler,220000,Ya
+PLG-067,Laki-laki,21,2 Tahun,Tanpa Internet,130000,Tidak
+PLG-068,Laki-laki,7,Bulanan,Tanpa Internet,120000,Tidak
+PLG-069,Perempuan,26,1 Tahun,Reguler,200000,Tidak
+PLG-070,Laki-laki,28,1 Tahun,Tanpa Internet,120000,Tidak
+PLG-071,Laki-laki,24,1 Tahun,Reguler,200000,Tidak
+PLG-072,Laki-laki,33,2 Tahun,Fiber Optik,300000,Tidak
+PLG-073,Perempuan,10,Bulanan,Reguler,200000,Tidak
+PLG-074,Laki-laki,9,Bulanan,Tanpa Internet,100000,Tidak
+PLG-075,Perempuan,23,2 Tahun,Reguler,180000,Tidak
+PLG-076,Perempuan,22,2 Tahun,Tanpa Internet,120000,Tidak
+PLG-077,Perempuan,21,2 Tahun,Reguler,220000,Tidak
+PLG-078,Laki-laki,16,1 Tahun,Fiber Optik,350000,Ya
+PLG-079,Perempuan,11,Bulanan,Reguler,220000,Tidak
+PLG-080,Perempuan,27,2 Tahun,Tanpa Internet,100000,Tidak
+PLG-081,Laki-laki,23,Bulanan,Reguler,220000,Tidak
+PLG-082,Laki-laki,19,Bulanan,Reguler,220000,Tidak
+PLG-083,Perempuan,3,Bulanan,Fiber Optik,,Ya
+PLG-084,Laki-laki,22,1 Tahun,Reguler,180000,Tidak
+PLG-085,Laki-laki,4,Bulanan,Fiber Optik,450000,Ya
+PLG-086,Laki-laki,13,1 Tahun,Fiber Optik,300000,Ya
+PLG-087,Laki-laki,14,Bulanan,Fiber Optik,300000,Tidak
+PLG-088,Laki-laki,19,Bulanan,Fiber Optik,300000,Tidak
+PLG-089,Laki-laki,36,2 Tahun,Tanpa Internet,120000,Tidak
+PLG-090,Perempuan,13,Bulanan,Fiber Optik,350000,Tidak
+PLG-091,Perempuan,25,1 Tahun,Fiber Optik,300000,Tidak
+PLG-092,Laki-laki,23,1 Tahun,Reguler,200000,Tidak
+PLG-093,Laki-laki,35,2 Tahun,Tanpa Internet,120000,Tidak
+PLG-094,Laki-laki,28,2 Tahun,Fiber Optik,250000,Tidak
+PLG-095,Perempuan,32,2 Tahun,Fiber Optik,300000,Tidak
+PLG-096,Laki-laki,8,Bulanan,Fiber Optik,350000,Tidak
+PLG-097,Perempuan,22,1 Tahun,Reguler,200000,Tidak
+PLG-098,Laki-laki,6,Bulanan,Reguler,220000,Ya
+PLG-099,Laki-laki,18,1 Tahun,Reguler,220000,Tidak
+PLG-100,Laki-laki,15,Bulanan,Reguler,200000,Tidak
+PLG-101,Perempuan,9,Bulanan,Fiber Optik,350000,Ya
+PLG-102,Perempuan,7,Bulanan,Tanpa Internet,100000,Tidak
+PLG-103,Laki-laki,24,1 Tahun,Fiber Optik,400000,Tidak
+PLG-104,Laki-laki,24,1 Tahun,Fiber Optik,350000,Tidak
+PLG-105,Perempuan,15,Bulanan,Fiber Optik,350000,Tidak
+PLG-106,Laki-laki,21,2 Tahun,Reguler,150000,Tidak
+PLG-107,Perempuan,12,Bulanan,Fiber Optik,300000,Tidak
+PLG-108,Laki-laki,15,Bulanan,Tanpa Internet,120000,Tidak
+PLG-109,Laki-laki,26,2 Tahun,Fiber Optik,300000,Tidak
+PLG-110,Perempuan,12,Bulanan,Fiber Optik,350000,Tidak
+PLG-111,Laki-laki,3,Bulanan,Fiber Optik,450000,Ya
+PLG-112,Laki-laki,3,Bulanan,Reguler,150000,Ya
+PLG-113,Perempuan,19,1 Tahun,Tanpa Internet,130000,Tidak
+PLG-114,Perempuan,14,1 Tahun,Fiber Optik,400000,Ya
+PLG-115,Laki-laki,8,Bulanan,Fiber Optik,400000,Ya
+PLG-116,Perempuan,29,1 Tahun,Tanpa Internet,120000,Tidak
+PLG-117,Laki-laki,28,1 Tahun,Reguler,180000,Tidak
+PLG-118,Perempuan,2,Bulanan,Fiber Optik,400000,Ya
+PLG-119,Laki-laki,19,1 Tahun,Reguler,180000,Tidak
+PLG-120,Laki-laki,34,2 Tahun,Reguler,180000,Tidak
+PLG-121,Laki-laki,24,2 Tahun,Reguler,200000,Tidak
+PLG-122,Laki-laki,28,2 Tahun,Tanpa Internet,,Tidak
+PLG-123,Laki-laki,13,1 Tahun,Fiber Optik,350000,Ya
+PLG-124,Perempuan,20,Bulanan,Reguler,200000,Tidak
+PLG-125,Laki-laki,26,1 Tahun,Tanpa Internet,130000,Tidak
+PLG-126,Laki-laki,29,2 Tahun,Reguler,220000,Tidak
+PLG-127,Perempuan,2,Bulanan,Fiber Optik,400000,Ya
+PLG-128,Laki-laki,13,1 Tahun,Fiber Optik,300000,Tidak
+PLG-129,Perempuan,19,Bulanan,Reguler,180000,Tidak
+PLG-130,Perempuan,19,Bulanan,Fiber Optik,350000,Tidak
+PLG-131,Perempuan,19,Bulanan,Reguler,150000,Tidak
+PLG-132,Perempuan,33,2 Tahun,Tanpa Internet,100000,Tidak
+PLG-133,Laki-laki,13,1 Tahun,Tanpa Internet,100000,Tidak
+PLG-134,Laki-laki,21,2 Tahun,Reguler,180000,Tidak
+PLG-135,Laki-laki,10,Bulanan,Tanpa Internet,100000,Tidak
+PLG-136,Perempuan,4,Bulanan,Fiber Optik,400000,Ya
+PLG-137,Perempuan,8,Bulanan,Reguler,180000,Ya
+PLG-138,Perempuan,4,Bulanan,Fiber Optik,300000,Ya
+PLG-139,Laki-laki,27,1 Tahun,Fiber Optik,400000,Tidak
+PLG-140,Laki-laki,28,1 Tahun,Fiber Optik,350000,Tidak
+PLG-141,Laki-laki,19,Bulanan,Tanpa Internet,120000,Tidak
+PLG-142,Perempuan,4,Bulanan,Fiber Optik,300000,Tidak
+PLG-143,Laki-laki,20,2 Tahun,Reguler,220000,Tidak
+PLG-144,Perempuan,1,Bulanan,Fiber Optik,400000,Ya
+PLG-145,Laki-laki,7,Bulanan,Fiber Optik,350000,Tidak
+PLG-146,Perempuan,6,Bulanan,Reguler,220000,Ya
+PLG-147,Laki-laki,27,1 Tahun,Fiber Optik,250000,Tidak
+PLG-148,Perempuan,19,Bulanan,Fiber Optik,400000,Tidak
+PLG-149,Perempuan,17,1 Tahun,Fiber Optik,350000,Tidak
+PLG-150,Laki-laki,7,Bulanan,Reguler,200000,Ya
+PLG-151,Perempuan,24,Bulanan,Fiber Optik,300000,Tidak
+PLG-152,Laki-laki,22,Bulanan,Reguler,220000,Tidak
+PLG-153,Laki-laki,3,Bulanan,Fiber Optik,400000,Ya
+PLG-154,Laki-laki,29,2 Tahun,Reguler,200000,Tidak
+PLG-155,Perempuan,2,Bulanan,Fiber Optik,350000,Ya
+PLG-156,Perempuan,27,1 Tahun,Fiber Optik,350000,Tidak
+PLG-157,Perempuan,25,2 Tahun,Reguler,180000,Tidak
+PLG-158,Laki-laki,26,1 Tahun,Fiber Optik,300000,Tidak
+PLG-159,Perempuan,8,Bulanan,Fiber Optik,350000,Ya
+PLG-160,Laki-laki,20,Bulanan,Fiber Optik,350000,Tidak
+PLG-161,Laki-laki,20,2 Tahun,Reguler,150000,Tidak
+PLG-162,Laki-laki,20,Bulanan,Fiber Optik,300000,Tidak
+PLG-163,Laki-laki,4,Bulanan,Tanpa Internet,130000,Tidak
+PLG-164,Perempuan,21,2 Tahun,Reguler,220000,Tidak
+PLG-165,Laki-laki,27,1 Tahun,Reguler,150000,Tidak
+PLG-166,Laki-laki,22,1 Tahun,Reguler,150000,Tidak
+PLG-167,Perempuan,9,Bulanan,Reguler,200000,Ya
+PLG-168,Perempuan,7,Bulanan,Reguler,150000,Tidak
+PLG-169,Laki-laki,17,Bulanan,Tanpa Internet,120000,Tidak
+PLG-170,Laki-laki,6,Bulanan,Fiber Optik,350000,Ya
+PLG-171,Laki-laki,13,1 Tahun,Reguler,180000,Tidak
+PLG-172,Laki-laki,5,Bulanan,Reguler,200000,Tidak
+PLG-173,Laki-laki,15,1 Tahun,Reguler,,Tidak
+PLG-174,Perempuan,28,1 Tahun,Fiber Optik,300000,Tidak
+PLG-175,Perempuan,20,Bulanan,Tanpa Internet,100000,Tidak
+PLG-176,Perempuan,13,Bulanan,Tanpa Internet,120000,Tidak
+PLG-177,Laki-laki,7,1 Tahun,Tanpa Internet,120000,Ya
+PLG-178,Perempuan,29,1 Tahun,Reguler,180000,Tidak
+PLG-179,Laki-laki,29,2 Tahun,Reguler,150000,Tidak
+PLG-180,Laki-laki,5,Bulanan,Fiber Optik,400000,Ya
+PLG-181,Laki-laki,16,Bulanan,Fiber Optik,300000,Tidak
+PLG-182,Perempuan,18,Bulanan,Tanpa Internet,100000,Tidak
+PLG-183,Laki-laki,22,2 Tahun,Reguler,200000,Tidak
+PLG-184,Laki-laki,21,2 Tahun,Fiber Optik,400000,Tidak
+PLG-185,Laki-laki,4,Bulanan,Fiber Optik,350000,Ya
+PLG-186,Perempuan,18,1 Tahun,Tanpa Internet,120000,Tidak
+PLG-187,Laki-laki,17,1 Tahun,Tanpa Internet,120000,Tidak
+PLG-188,Perempuan,24,2 Tahun,Fiber Optik,350000,Tidak
+PLG-189,Perempuan,15,1 Tahun,Fiber Optik,450000,Ya
+PLG-190,Laki-laki,23,1 Tahun,Tanpa Internet,120000,Tidak
+PLG-191,Perempuan,16,1 Tahun,Fiber Optik,350000,Tidak
+PLG-192,Perempuan,4,Bulanan,Tanpa Internet,120000,Ya
+PLG-193,Perempuan,11,Bulanan,Fiber Optik,400000,Tidak
+PLG-194,Laki-laki,20,2 Tahun,Fiber Optik,350000,Tidak
+PLG-195,Perempuan,14,Bulanan,Reguler,180000,Tidak
+PLG-196,Perempuan,36,2 Tahun,Fiber Optik,350000,Tidak
+PLG-197,Perempuan,7,Bulanan,Reguler,,Tidak
+PLG-198,Perempuan,27,2 Tahun,Reguler,180000,Tidak
+PLG-199,Laki-laki,36,2 Tahun,Fiber Optik,300000,Tidak
+PLG-200,Laki-laki,17,Bulanan,Fiber Optik,300000,Tidak
+PLG-201,Laki-laki,20,1 Tahun,Reguler,200000,Tidak
+PLG-202,Laki-laki,13,1 Tahun,Reguler,180000,Tidak
+PLG-203,Laki-laki,18,1 Tahun,Reguler,150000,Tidak
+PLG-204,Laki-laki,29,1 Tahun,Fiber Optik,300000,Tidak
+PLG-205,Perempuan,23,Bulanan,Fiber Optik,400000,Tidak
